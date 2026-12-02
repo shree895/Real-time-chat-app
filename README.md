@@ -52,10 +52,9 @@ Chatty follows a modular application structure:
 3. *Database Layer:* Uses SQLite to store and retrieve application data.
 4. *Deployment Layer:* Hosts the Streamlit application through Streamlit Community Cloud.
 5. *Android Layer:* Uses a Kotlin-based WebView wrapper to access the hosted application through an Android APK.
+## 📁 Project Structure
 
-## 📂 Project Structure
-
-text
+```text
 Real-time-chat-app/
 │
 ├── app.py
@@ -84,7 +83,11 @@ Real-time-chat-app/
 │   └── config.toml
 │
 ├── requirements.txt
+│
 └── .gitignore
+```
+
+
 
 
 ## ⚙️ Run the Project Locally
